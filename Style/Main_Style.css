@@ -1,0 +1,227 @@
+.contenedor_M {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+   flex-wrap: wrap;  
+    background-color: rgba(73, 73, 73, 0);
+    border-radius: 20px 20px 0 0;
+    width: 100%; /* ocupa todo el ancho disponible */
+    box-sizing: border-box; /* incluye padding en el ancho */
+    padding: 10px;
+    margin-top: 2%;
+    align-items: stretch;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Caja1, .Caja2 {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(60, 59, 59);
+    border-radius: 23px;
+    padding: 10px;
+    width: 100%;       /* ahora cada caja ocupa proporcional al contenedor */
+    max-width: 600px;  /* opcional: limita ancho máximo */
+    box-sizing: border-box;
+    
+}
+.Caja1{
+    align-items: center;
+}
+
+.Caja1 table {
+    width: 90%;
+    margin-top: 5%;             /* la tabla ocupa todo el ancho del div */
+    border-collapse: collapse;
+    table-layout: auto;      /* columnas se ajustan al contenido */
+    text-align: center;
+}
+
+.Caja1 th, .Caja1 td {
+   word-break: break-word;
+    padding: 8px 12px;
+    border-right: 2px solid #2c2c2c;
+    text-align: left;
+    color: aliceblue;
+    background-color:rgb(77, 77, 77);
+    font-size: clamp(12px, 2vw, 16px); /* tamaño de texto relativo al ancho */
+}
+.Caja1 th{
+    padding-top: 2%;
+    text-align: center; 
+}
+.Caja1 th:first-child{
+   
+    border-top-left-radius: 20px;
+}
+.Caja1 th:last-child, td:last-child{
+    border-top-right-radius: 20px;
+    border-right: 0px ;
+}
+.Caja1 td {
+    
+    text-align: center;     /* centra horizontalmente el contenido */
+    border-radius: 0;            /* sin esquinas redondeadas */
+    border-top: 7px solid #3c3b3b; /* grosor, estilo y color */
+}
+
+.Caja1 thead th {
+    background-color: rgb(77, 77, 77);
+}
+.Caja1{
+
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0%;
+    height:656px;
+}
+
+.Caja2{
+    border-top-left-radius: 0%;
+    border-bottom-left-radius: 0%;
+}
+
+.Caja2 p {
+    margin: 0 0 5px 0;
+    padding: 5px;
+    color: aliceblue;
+    font-size: clamp(12px, 2vw, 16px); /* se achica al reducir pantalla */
+}
+.img-h2 {
+    display: flex;
+    align-items: center;           /* centra verticalmente texto e imagen */
+    justify-content: center;     /* alinea todo a la derecha */
+    gap: 15px;                     /* espacio entre texto e imagen */
+    color: #ffffff;
+    background-color: transparent;
+    padding: 3px 3%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: xx-large;
+    flex-wrap: wrap;               /* si achica la pantalla, texto e imagen bajan */
+}
+
+.img-h2 h2 {
+    margin: 0;
+    margin-left: 1%;
+    line-height: 1.0;              /* controla separación entre líneas */
+    letter-spacing: 10px;
+}
+
+.img-h2 img {
+    width: 50%;                    /* ocupa la mitad del ancho disponible */
+    max-width: 400px;              /* limita el tamaño máximo */
+    height: auto;                  /* mantiene proporción */
+}
+
+input {
+
+    height: 45px;
+    padding: 15px 15px;
+    border-radius: 8px;
+    border: 1px solid #555;
+    outline: none;
+    font-size: 16px;
+    background-color: #2c2c2c;
+    color: #fff;
+    margin-bottom: 7%;
+    flex: 1 1 48%; 
+    min-width: 150px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #007bff; /* cambia el borde al hacer focus */
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3); /* efecto más visible */
+}
+
+
+/* Oculta el checkbox original */
+.custom-checkbox input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* Contenedor del checkbox */
+.custom-checkbox {
+  display: inline-block;
+  position: relative;
+  width: 20px;
+  height: 20px;
+}
+
+/* Casilla personalizada */
+.custom-checkbox .checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  background-color: #2c2c2c;
+  border-radius: 5px;
+  border: 2px solid #62ff4d;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.custom-checkbox:hover .checkmark {
+  background-color: #3d3d3d;
+}
+
+/* Checkbox marcado */
+.custom-checkbox input:checked ~ .checkmark {
+  background-color: #6bff4d00;
+  border-color: #38ff1e;
+}
+
+/* Tilde dentro del checkbox */
+.custom-checkbox .checkmark::after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+/* Mostrar tilde cuando está seleccionado */
+.custom-checkbox input:checked ~ .checkmark::after {
+  display: block;
+  left: 6px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+
+button.full {
+    padding: 6px 16px;
+    height: 40px;
+    width: 150px;
+    border-radius: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #2b2b2b;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button.full:hover {
+    background: #1e90ff;
+    transform: translateY(-2px);
+}
+
+button.full:active {
+    background: #0077cc;
+    transform: scale(0.98);
+}
+
+.full:last-child {
+    margin-left: auto;
+    margin-bottom: 5%;
+    margin-right: 3%; /* empuja el primer botón hacia la derecha */
+}
+

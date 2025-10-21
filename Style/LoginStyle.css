@@ -1,0 +1,158 @@
+body{
+background: linear-gradient(35deg, rgb(45, 45, 45) 4px, rgb(29, 29, 29) 20%);
+    backdrop-filter: blur(8px);
+    background-attachment: fixed;
+    color: rgb(255, 255, 255);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 156%;
+    user-select: none;
+    background-repeat: no-repeat;
+    margin: 0;      
+      
+}
+.Jefe{
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.padre_login{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin: 4%;
+    padding: 3%;
+    width: 38%;
+    height: auto;
+    margin-top: 8%;
+    margin-left: 15%;
+    border: none;
+    border-radius: 6%;
+    background-color: rgba(26, 26, 26, 0.377);
+    backdrop-filter: blur(8px);
+}
+h2{
+
+
+    font-weight: 800;
+}
+input {
+
+    height: 45px;
+    padding: 15px 15px;
+    border-radius: 8px;
+    border: 1px solid #555;
+    outline: none;
+    font-size: 16px;
+    background-color: #2c2c2c;
+    color: #fff;
+    margin-bottom: 7%;
+    flex: 1 1 48%; /* casi la mitad de la fila */
+    min-width: 150px;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #007bff; /* cambia el borde al hacer focus */
+  box-shadow: 0 2px 8px rgba(0, 123, 255, 0.3); /* efecto más visible */
+}
+
+
+.imagen{
+    position: relative;
+    top: 64%;
+    margin-right: 9%;
+    width: 50%;
+    aspect-ratio: 1 / 1; /* mantiene proporción cuadrada */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; /* evita que la imagen se salga */
+    border-radius: 10px; /* opcional, se ve más prolijo */
+}
+.imagen img {
+
+   width: 100%;
+height: 100%;
+object-fit: cover; /* ajusta la imagen sin deformar */
+  left: 8%;
+  top: 10%;
+  /*animation: rotar 5s infinite alternate; /* ida y vuelta */
+}
+
+.imagen .texto {
+  position: absolute;
+  right: 60%;
+  top: 20%;
+  transform: translateX(-50%);
+  color: rgba(43, 205, 255, 0.733);
+  font-size: large;
+  text-align: center;
+  font-size: 30px; /* cambiá el tamaño acá */
+
+}
+.imagen .texto1 {
+  position: absolute;
+  right: 5%;
+top: 70%;
+
+  transform: translateX(-50%);
+  color: rgba(255, 30, 30, 0.705);
+  font-size: large;
+  text-align: center;
+  font-size: 30px; /* cambiá el tamaño acá */
+
+}
+
+button.full {
+    padding: 4% 42%;
+    height: 100%;
+    margin-top: 5%;
+    border: none;
+    border-radius: 8px;
+    background: #4da3ff;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button.full:hover {
+    background: #1e90ff;
+    transform: translateY(-2px);
+}
+
+button.full:active {
+    background: #0077cc;
+    transform: scale(0.98);
+}
+
+button.full a{
+    flex: 1 1 100%; /* ocupa toda la fila */
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 100%;
+    transition: color 0.3s ease;
+}
+a {
+    flex: 1 1 100%; /* ocupa toda la fila */
+    color: #4da3ff;
+    text-decoration: none;
+    font-size: 80%;
+    transition: color 0.3s ease;
+}
+
+
+
+a:hover {
+    color: #1e90ff;
+}
+
+.padre_login img{
+    width: 42%;
+    position: fixed;
+    top: 4%;
+    right: -26px;
+
+}
